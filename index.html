@@ -1,99 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Live Coding JS – Edu Dashboard</title>
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Mastery By Rumah IT</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="navbar">
+    <h1>JavaScript Mastery By Rumah IT</h1>
+    <p>PAKSA – TERBIASA – BISA – LUARBIASA</p>
+  </header>
 
-    <!-- ===== HEADER ===== -->
-    <header>
-        <h1>JavaScript Mastery By Rumah IT</h1>
-        <p>PAKSA - TERBIASA - BISA - LUARBIASA </p>
-    </header>
+  <main class="container">
+    <section class="card">
+      <h2>Function Trigger Buttons</h2>
+      <div class="actions">
+        <button id="clear" class="icon-btn">🗑️</button>
+        <button id="add" class="icon-btn purple">＋</button>
+      </div>
+      <div class="buttons">
+        <button class="func-btn" data-func="1">F1</button>
+        <button class="func-btn" data-func="2">F2</button>
+        <button class="func-btn" data-func="3">F3</button>
+        <button class="func-btn" data-func="4">F4</button>
+        <button class="func-btn" data-func="5">F5</button>
+        <button class="func-btn" data-func="6">F6</button>
+        <button class="func-btn" data-func="7">F7</button>
+        <button class="func-btn" data-func="8">F8</button>
+        <button class="func-btn" data-func="9">F9</button>
+        <button class="func-btn" data-func="10">F10</button>
+      </div>
+    </section>
 
-    <!-- ===== MAIN CONTENT ===== -->
-    <main class="container">
-        
-        <!-- === BUTTONS AREA === -->
-        <section class="box" id="buttons-section">
-            <h2>Function Trigger Buttons</h2>
-            <button class="icon-btn icon" onclick="clearOutput()" title="Clear Output">🗑️</button>
-            <button class="icon-btn icon" onclick="addNewPharaghraph()" title="Add New Line">➕</button>
-            <!-- Tambahkan tombol lainnya sesuai materi -->
-            <br><br>
+    <section class="card output">
+      <h2>Output / Result</h2>
+      <div id="result" class="result-box"></div>
+    </section>
+  </main>
 
-            <div>
-                <button class="icon-btn" onclick="togglePopup('1')" title="Toggle Modal">F1</button>
-                <button class="icon-btn" onclick="f2()" title="Toggle Modal">F2</button>
-                <button class="icon-btn" onclick="" title="Toggle Modal">F3</button>
-                <button class="icon-btn" onclick="" title="Toggle Modal">F4</button>
-                <!-- Tambahkan tombol lainnya sesuai materi -->
-            </div>
-        </section>
-
-        <!-- === OUTPUT AREA === -->
-        <section class="box" id="output-section">
-            <h2>Output / Result</h2>
-            <div id="outputBox"></div>
-        </section>
-
-    </main>
-
-    <!-- ===== FOOTER ===== -->
-    <footer>
-        <p>Made for Programming Classs Batch 23  | EL Course &copy; 2025</p>
-    </footer>
-
-
-
-    <!-- ===== MODAL / NOTIFICATION POPUP ===== -->
-    
-    <div id="popupModal1" class="modal hidden">
-
-        <div class="modal-content">
-            <span class="close-btn" onclick="togglePopup('1')">&times;</span>
-            <section id="form-section">
-                <h2>Input Data</h2>
-                <form id="F1">
-                    <label for="nameInput">Nama:</label>
-                    <input type="text" id="nameInput" name="name" placeholder="Masukkan nama" required />
-
-                    <label for="ageInput">Umur:</label>
-                    <input type="number" id="ageInput" name="age" placeholder="Masukkan umur" required />
-
-                    <button type="submit">Submit</button>
-                </form>
-            </section>
-        </div>
+  <!-- Modal Input -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="close-modal" class="close-btn">&times;</span>
+      <h2 id="modal-title">Input Data</h2>
+      <form id="data-form">
+        <label id="label1" for="input1"></label>
+        <input type="text" id="input1" required placeholder="Masukkan jawaban...">
+        <label id="label2" for="input2"></label>
+        <input type="text" id="input2" placeholder="Masukkan jawaban...">
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
     </div>
+  </div>
 
-
-    <div id="popupModal2" class="modal hidden">
-        <div class="modal-content">
-            <span class="close-btn" onclick="togglePopup('2')">&times;</span>
-            <section id="form-section">
-                <h2>Input Data</h2>
-                <form id="F2">
-                    <label for="nameInput">Nama f2:</label>
-                    <input type="text" id="nameInput2" name="name" placeholder="Masukkan nama" required />
-
-                    <label for="ageInput">Umur f2:</label>
-                    <input type="number" id="ageInput2" name="age" placeholder="Masukkan umur" required />
-
-                    <button type="submit">Submit</button>
-                </form>
-            </section>
-        </div>
-    </div>
-
-   
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
-
 </html>
